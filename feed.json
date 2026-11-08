@@ -42,7 +42,9 @@
       ],
       "series": "paperz",
       "series_part": 8,
-      "commit_times": [],
+      "commit_times": [
+        "2026-11-08T15:39:03-06:00"
+      ],
       "license": "CC0 1.0",
       "canonical_url": "https://halapenyoharry.github.io/paperz/montana-initiative.html",
       "syndication": {},
@@ -5273,11 +5275,11 @@
       "prominence": "primary",
       "itemCount": 8,
       "ok": true,
-      "readAt": "2026-11-08T18:16:33.083Z"
+      "readAt": "2026-11-08T22:06:22.678Z"
     }
   ],
   "_rtagz": {
-    "built": "2026-11-08T18:16:33.114Z",
+    "built": "2026-11-08T22:06:22.712Z",
     "systems": {
       "paperz": {
         "sourceId": "local://_build/content",
@@ -7598,6 +7600,6 @@
     }
   },
   "_postpipe": {
-    "engine_commit": "a117b85"
+    "engine_commit": "d601369"
   }
 }
