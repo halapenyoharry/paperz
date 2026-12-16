@@ -121,6 +121,16 @@
       ],
       "firstSeen": "2026-11-28",
       "source": "url"
+    },
+    "information-topology": {
+      "urls": [
+        "https://haroldyoung.net/paperz/information-topology.html"
+      ],
+      "titles": [
+        "Information to topology"
+      ],
+      "firstSeen": "2026-12-16",
+      "source": "url"
     }
   }
 }

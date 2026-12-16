@@ -7,6 +7,26 @@
   },
   "papers": [
     {
+      "slug": "information-topology",
+      "title": "Information to topology",
+      "subtitle": "Getting past the graph fuzzball, and how trial, error, and four relational categories turned into a universal structural format",
+      "date": "2026-12-16",
+      "version": "1.0",
+      "tags": [
+        "graph-theory",
+        "hypergraphs",
+        "topology",
+        "information",
+        "subsidiarity",
+        "provenance",
+        "knowledge-representation",
+        "visualization",
+        "systems-topology",
+        "human-ai-collaboration"
+      ],
+      "summary": "What started as frustration with a 33,786-object JSON count and an unreadable force-directed hairball grew, through months of trial, error, and research across graph theory, linguistics, and social philosophy, into a three-primitive hypergraph specification paired with a self-verifying bundle envelope. Tested across classic books, a poetry collection, a 380-gigabyte media archive, websites, executable dataflow pipelines, and open project work, the pair forms a universal structural layer that leaves files in their native bytes while joining their relations without overwriting grain."
+    },
+    {
       "slug": "human-power",
       "title": "Human power and flywheels",
       "subtitle": "How much energy one body produces in a lifetime, and why a spinning wheel breaks or leaks before it can hold it",
