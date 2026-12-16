@@ -6,7 +6,8 @@ subtitle: "Getting past the graph fuzzball, and how trial, error, and four relat
 version: 1.0
 date: 2026-12-16
 audience: anyone who has loaded real data into a graph viewer, stared at a tangled hairball of grey lines, and known that the screen was lying about the structure underneath
-license: CC0-1.0
+license: CC-BY-NC-ND-4.0
+attribution: Harold Young
 tags: [graph-theory, hypergraphs, topology, information, subsidiarity, provenance, knowledge-representation, visualization, systems-topology, human-ai-collaboration]
 lineage: [eulerian-graph-theory, higher-order-hypergraphs, multilayer-networks, subsidiarity-doctrine, bibliographic-lrm, universal-dependencies]
 links: ["[[squash-the-triangle]]", "[[the-contracted-edge]]", "[[the-joint-cognitive-system]]", "[[the-twenty-watt-watch]]", "[[topothink]]"]
@@ -337,4 +338,4 @@ Graph viewers turn real data into unreadable fuzzballs because they inherit Eule
 
 **Neither, exactly:** The specific synthesis that emerged in the `2026-12-16` dialogue between catching up on a week of scattered engineering commits and stepping back to evaluate them as a whole: recognizing that universality does not belong to the JSON hypergraph file in isolation, which would fail on continuous binary media, but to the coupled pair of a closed three-primitive hypergraph and a structure-only or content-included `src-bundle` envelope sitting cleanly above native bytes.
 
-*Donated to the commons.*
+*Shared under Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 (CC BY-NC-ND 4.0, Harold Young). Rights to the underlying ideas, specifications, and commercial uses are retained by the human author.*

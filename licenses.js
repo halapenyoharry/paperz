@@ -22,6 +22,11 @@
       url: 'https://creativecommons.org/licenses/by-nc/4.0/',
       meaning: 'Free to use with credit, non-commercially.'
     },
+    'CC-BY-NC-ND-4.0': {
+      name: 'CC BY-NC-ND 4.0',
+      url: 'https://creativecommons.org/licenses/by-nc-nd/4.0/',
+      meaning: 'Free to share verbatim with credit, non-commercially; derivative and idea rights retained.'
+    },
     'all-rights-reserved': {
       name: 'All rights reserved',
       url: '',
