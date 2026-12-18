@@ -22,7 +22,7 @@ Every `zpaper` in this archive is:
 - **Dossier of Primary Sources**: Frontloaded with an elegant, curated abstract of its foundational texts and intellectual lineage.
 - **MLA Cited via Author-Preferred Sources**: In-text citations and Works Cited link directly to the author's preferred commercial source, university press, or open-access repository—strictly bypassing monopolistic platforms (no Amazon).
 - **Heavy Frontmatter**: Tagged with rich conceptual domains, methodologies, lineages, and relational wikilinks (`[[slug]]`).
-- **Transparently Attributed**: Concludes with a canonical three-column contribution statement (`**Human:**`, `**Machine:**`, `**Neither, exactly:**`).
+- **Transparently Attributed**: Opens with a plain note describing what the human and the AI each contributed (reserving verbatim quotes for rare lines genuinely worth capturing rather than pasting the starting prompt) and concludes with a canonical three-part contribution statement (`**Human:**`, `**Machine:**`, `**Neither, exactly:**`).
 - **Donated to the Commons**: Released openly without proprietary friction.
 
 ---
@@ -49,7 +49,7 @@ subtitle: The line under the title
 version: 1.0
 date: YYYY-MM-DD
 audience: target audience or persona
-license: CC0-1.0            # or CC-BY-4.0, CC-BY-SA-4.0, CC-BY-NC-4.0, all-rights-reserved
+license: CC0-1.0            # or CC-BY-4.0, CC-BY-SA-4.0, CC-BY-NC-4.0, CC-BY-NC-ND-4.0, all-rights-reserved
 attribution: Your Name      # needed for CC-BY* and all-rights-reserved
 tags: [ethics, topology, cognitive-budget, systems]
 lineage: [marxian-political-economy, hebbian-neuroscience]

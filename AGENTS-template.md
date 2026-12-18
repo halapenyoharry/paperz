@@ -50,6 +50,7 @@ Each zpaper declares its own `license` in frontmatter. **Ask the human which lic
 | `CC-BY-4.0` | Free to use with credit to the human author. |
 | `CC-BY-SA-4.0` | Free to use with credit; derivatives must stay open. |
 | `CC-BY-NC-4.0` | Free to use with credit, non-commercially. |
+| `CC-BY-NC-ND-4.0` | Free to share verbatim with credit, non-commercially; derivative and idea rights retained. |
 | `all-rights-reserved` | The human retains rights to the human contribution. |
 
 For any `CC-BY*` license or `all-rights-reserved`, also set `attribution:` to the name the human author wants credited. The license registry lives in `licenses.js`; add new licenses there, not in the pages.
@@ -93,7 +94,7 @@ references:
 
 ### Document Body Sequence
 
-1. **Title & Subtitle**:
+1. **Title, Subtitle & Primary Visual (When Applicable)**:
    ```markdown
    # The contracted edge
 
@@ -101,13 +102,14 @@ references:
 
    ---
    ```
+   When a zpaper carries a primary interactive SVG model or diagram, place `Figure 1` (with zero blank lines inside the `<svg>...</svg>` block, followed by its `*Figure 1. ...*` caption and a `---` rule) immediately after the title rule so readers encounter and test the model above the excerpt fold.
 
-2. **The Inception Blockquote**:
-   Open with the verbatim human thought experiment, conversational spark, or core question that triggered the paper, followed by a brief italicized context line:
+2. **Opening Note on Human and AI Contributions**:
+   Open with a concise, plain description of what the human author and the AI each contributed to the work: how the inquiry started, what question, lived observation, constraints, or structural frame the human brought, and what formalization, audit, simulation, or synthesis the AI supplied.
+   - **Do not paste the raw starting prompt at the top of the paper.** Working chat prompts are rough input, not epigraphs.
+   - **Reserve verbatim quotes for rare lines genuinely worth capturing**: include a direct quote from the human only when the exact phrasing carries real conceptual weight or an irreducible turn of thought that paraphrase would lose.
    ```markdown
-   > I imagine the system of smoking weed. I grow it — the sun, water, the whole thing...
-
-   *A thought experiment run in smoke, one evening in October. This paper is its expansion.*
+   *How this paper came together: The human author framed convenience as graph contraction from a lived comparison between growing a plant from seed and buying a pre-rolled commodity at a counter, and identified attention as the scarce moral budget. The AI formalized the contraction operator over supply-chain graphs, connected the model to Marxian commodity fetishism, Hebbian reinforcement, and behavioral self-command, and drafted the exposition.*
 
    ---
    ```
@@ -162,8 +164,8 @@ references:
    - Marx, Karl. [*Capital: A Critique of Political Economy, Volume 1*](url). Translated by Samuel Moore and Edward Aveling, Progress Publishers, 1887.
    ```
 
-9. **Contribution Statement & Commons License**:
-   Every zpaper concludes with the canonical three-part attribution block:
+9. **Contribution Statement & License**:
+   Every zpaper concludes with the canonical three-part attribution block, expanding the opening contributions note into explicit accountability across human, machine, and emergent session dynamics, followed by the paper's license line (matching `license` and `attribution` in frontmatter):
    ```markdown
    ---
 
@@ -173,7 +175,7 @@ references:
 
    **Machine:** Formalization, structural mapping, drafting, naming the patterns, and synthesizing connections.
 
-   **Neither, exactly:** The emergent dynamics of the session—the way the loop between human and machine produced insights neither started with, or reflexive self-demonstrations of the paper's thesis during its drafting.
+   **Neither, exactly:** The emergent dynamics of the session, where the loop between human and machine produced insights neither started with, or reflexive self-demonstrations of the paper's thesis during its drafting.
 
    *Donated to the commons.*
    ```
